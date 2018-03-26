@@ -8,5 +8,9 @@ just posting this here as a resource
 ## Software / ML  
 * Podcast: [Machine Learning Guide - 24.Tech Stack](http://ocdevel.com/podcasts/machine-learning/24) @pseudodennis  
 intro to the tools everyone talks about, but no one explains what they are  
+* [Online book](http://www.deeplearningbook.org/)  
+not sure how helpful, recommended on the above podcast resource page. It's free!  
+* [CodinGame](https://www.codingame.com/start) / [codewars](https://www.codewars.com/)  
+for learning Pyton (or anything else)
 
-## Arduino/Hardware
+## Arduino / Hardware
