@@ -6,7 +6,7 @@ documents on GitHub like this one use Markdown syntax for styling (example: two 
 just posting this here as a resource
 
 ## Software / ML  
-* Podcast: [Machine Learning Guide - 24.Tech Stack](http://ocdevel.com/podcasts/machine-learning/24)
+* Podcast: [Machine Learning Guide - 24.Tech Stack](http://ocdevel.com/podcasts/machine-learning/24)  
 intro to the tools everyone talks about, but no one explains what they are  
 * [Online book](http://www.deeplearningbook.org/)  
 not sure how helpful, recommended on the above podcast resource page. It's free!  
