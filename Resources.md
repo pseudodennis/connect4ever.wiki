@@ -14,6 +14,6 @@ not sure how helpful, recommended on the above podcast resource page. It's free!
 for learning Pyton (or anything else)
 * [deeplearning4j](https://deeplearning4j.org/documentation)  
 the documentation has lots of info on neural networks in general  
-*[TensorFlow](https://www.tensorflow.org/get_started/)
+* [TensorFlow](https://www.tensorflow.org/get_started/)
 
 ## Arduino / Hardware
