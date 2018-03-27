@@ -7,10 +7,9 @@
   - Harriet
     // stuff i will do
   - Joey
-    //  - make sim
-        - start testing molding methods
-	- start to code sim
-        - start on parts list
+    // make wiring sim and start coding it.
+       test molding methods
+       start making part list  
 
 
     
@@ -21,7 +20,10 @@
   - Harriet
     // stuff i will do
   - Joey
-    // stuff i will do
+    // finalize parts list
+       do more coding
+       look into coding liberys 
+       test closed and bacon molding methods
 
 ## 3) April 5
   - Dennis: break down a code example and attempt to plan out code structure
@@ -30,7 +32,8 @@
   - Harriet
     // stuff i will do
   - Joey
-    // stuff i will do
+    // finish coding
+       start making part and put them together
 
 ## 4) April 12
   - Dennis: code the first part of the structure (environment state?)
@@ -40,7 +43,7 @@
   - Harriet
     // stuff i will do
   - Joey
-    // stuff i will do
+    // transfer code from sim to project
 
 ## 5) April 19
   - Dennis: code the second part of the structure (setting up the framework?)
@@ -49,7 +52,7 @@
   - Harriet
     // stuff i will do
   - Joey
-    // stuff i will do
+    // find way and code java data bridge
 
 ## 6) April 26
   - Dennis: code the third part of the structure (handing off the learned policy)
@@ -58,7 +61,7 @@
   - Harriet
     // stuff i will do
   - Joey
-    // stuff i will do
+    // test and bug fix
 
 ## 7) May 3
   - Dennis: help troubleshoot the hardware and freak out
