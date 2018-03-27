@@ -8,8 +8,11 @@
     // stuff i will do
   - Joey
     //  - make sim
-        - start testing molding mothed
+        - start testing molding methods
 	- start to code sim
+        - start on parts list
+
+
     
 ## 2) March 29
   - Dennis: research the choosen framework; look for code examples to determine overall structure
