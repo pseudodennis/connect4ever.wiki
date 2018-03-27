@@ -7,7 +7,9 @@
   - Harriet
     // stuff i will do
   - Joey
-    // stuff i will do
+    //  - make sim
+        - start testing molding mothed
+	- start to code sim
     
 ## 2) March 29
   - Dennis: research the choosen framework; look for code examples to determine overall structure
