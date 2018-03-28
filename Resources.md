@@ -15,5 +15,6 @@ for learning Pyton (or anything else)
 * [deeplearning4j](https://deeplearning4j.org/documentation)  
 the documentation has lots of info on neural networks in general  
 * [TensorFlow](https://www.tensorflow.org/get_started/)
+* [Suggestion] Git hub site for AI connect 4 games [Repo](https://github.com/deloschang/Connect-4-AI/blob/master/Connect4Game.java)
 
 ## Arduino / Hardware
