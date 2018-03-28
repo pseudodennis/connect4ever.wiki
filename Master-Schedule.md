@@ -3,7 +3,7 @@
   - Dennis: research the deeplearning4j framework; consider learning Python
     
   - Ian
-    // Research the Torch / PyTorch machine learning framework
+    // Research the Torch / PyTorch machine learning framework  [PyTorch](http://pytorch.org/)
   - Harriet
     // stuff i will do
   - Joey
