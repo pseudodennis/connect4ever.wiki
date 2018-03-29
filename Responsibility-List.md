@@ -19,10 +19,14 @@
 
 ## Harriet  
 Make working game prototype
-- (4/12) Class that accepts move as parameter, returns modified array
 - (4/5) Class for Scoring mechanism
 - (4/5) Class for testing for a winner
+- (4/12) Class that accepts move as parameter, returns modified array
 - (4/12) Tester program for the classes
+- (4/18) Attempt to link environment with the NN model
+- (4/25) Troubleshoot the code
+- (5/2) Troubleshoot the whole thing and freak out
+-        (extra time) build an image recognizer that converts an image to an array
 
 ## Joey
 
