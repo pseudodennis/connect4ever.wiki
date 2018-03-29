@@ -29,6 +29,8 @@ things we have (for free)
 
 things we may need ??
 - regular motor
+https://www.adafruit.com/product/2307
+
 - 5 Volt relay
 
 - lexsand
