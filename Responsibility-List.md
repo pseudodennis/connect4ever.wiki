@@ -1,11 +1,21 @@
 ## Ian
-
+- (4/4)    Make a decision on a nn framework
+- (4/4)    Bring code examples and evaluate them as a group; pick one
+- (4/11)    Annotate a code example to understand each line
+- (4/18)    Attempt to link Harriet's environment with NN model
+- (4/25)    Troubleshoot the code
+- (5/2)    Troubleshoot the whole thing and freak out
+-        (extra time) build an image recognizer that converts an image to an array
 
 ## Dennis
 - (4/4)    Make a decision on a nn framework
 - (4/4)    Bring code examples and evaluate them as a group; pick one
 - (4/11)    Annotate a code example to understand each line
-- (4/
+- (4/18)    Attempt to link Harriet's environment with NN model
+- (4/25)    Troubleshoot the code
+- (5/2)    Troubleshoot the whole thing and freak out
+-        (extra time) build an image recognizer that converts an image to an array
+
 
 ## Harriet  
 - Make working game prototype
@@ -13,3 +23,4 @@
 - Scoring mechanism
 
 ## Joey
+
