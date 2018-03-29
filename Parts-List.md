@@ -1,0 +1,40 @@
+
+things we need
+
+- Micro Switch with Roller Lever
+10pcs Micro Roller Lever Arm Open Close Limit Switch Kw12-3 PCB Microswitch Hot
+https://www.ebay.com/p/10pcs-Micro-Roller-Lever-Arm-Open-Close-Limit-Switch-Kw12-3-PCB-Microswitch-Hot/19008125867?iid=253466008016
+
+- spool of wire (red and black)
+7.5m of solid core 22 AWG wire (red and black)
+https://shop.pimoroni.com/products/wire-spool
+
+// other wire
+// Solid-Core Wire Spool - 25ft - 22AWG - Red
+// PRODUCT ID: 288
+// https://www.adafruit.com/product/288
+
+- servo motors
+
+
+things we have (for free)
+- solder for soldering iron
+- soldering iron
+- light / LED
+- buzzer
+
+things we may need ??
+- regular motor
+- 5 Volt relay
+
+- lexsand
+- kidex
+- dremal bits
+- scoring knife / box cutter (look into more)
+
+- alumina foil
+- used water bottles (free)
+- used plastic milk cartens (free)
+- other used plastic contaners (free)
+- cooked bacon fat (free)
+- oven / bathtub cleaner (something with lye in it)
