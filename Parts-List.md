@@ -29,6 +29,7 @@ things we may need ??
 
 - lexsand
 - kidex
+- wood
 - dremal bits
 - scoring knife / box cutter (look into more)
 
