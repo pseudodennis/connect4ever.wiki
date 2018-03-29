@@ -15,6 +15,9 @@ https://shop.pimoroni.com/products/wire-spool
 // https://www.adafruit.com/product/288
 
 - servo motors
+Micro servo
+PRODUCT ID: 169
+https://www.adafruit.com/product/169?gclid=EAIaIQobChMI6ufWgtuS2gIVF8DICh28JQaqEAQYAiABEgJrrfD_BwE
 
 
 things we have (for free)
@@ -22,6 +25,7 @@ things we have (for free)
 - soldering iron
 - light / LED
 - buzzer
+- arduino
 
 things we may need ??
 - regular motor
