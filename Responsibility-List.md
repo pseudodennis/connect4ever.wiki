@@ -18,9 +18,11 @@
 
 
 ## Harriet  
-- Make working game prototype
-- Class that accepts move as parameter, returns modified array
-- Scoring mechanism
+Make working game prototype
+- (4/12) Class that accepts move as parameter, returns modified array
+- (4/5) Class for Scoring mechanism
+- (4/5) Class for testing for a winner
+- (4/12) Tester program for the classes
 
 ## Joey
 
