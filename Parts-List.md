@@ -33,7 +33,7 @@ things we may need ??
 - dremal bits
 - scoring knife / box cutter (look into more)
 
-- alumina foil
+- aluminum foil
 - used water bottles (free)
 - used plastic milk cartens (free)
 - other used plastic contaners (free)
