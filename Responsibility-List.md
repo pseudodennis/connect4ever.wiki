@@ -29,4 +29,14 @@ Make working game prototype
 -        (extra time) build an image recognizer that converts an image to an array
 
 ## Joey
+- (4/5) find integration for java  
+        look into library
+        build cardboard model
+        test last molding methods
+        finish parts list
+- (4/18) finish coding and integration to java 
+- (4/25) transfer code for sim to real life circuits
+         build circuits  
+- (5/2) Troubleshoot the whole thing and freak out
+-        (extra time) build an image recognizer that converts an image to an array
 
