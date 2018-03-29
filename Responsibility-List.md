@@ -30,10 +30,10 @@ Make working game prototype
 
 ## Joey
 - (4/5) find integration for java  
-        look into library
-        build cardboard model
-        test last molding methods
         finish parts list
+        test last molding methods
+- (4/12) look into library
+         build cardboard model
 - (4/18) finish coding and integration to java 
 - (4/25) transfer code for sim to real life circuits
          build circuits  
