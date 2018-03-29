@@ -5,8 +5,8 @@ things we need
 10pcs Micro Roller Lever Arm Open Close Limit Switch Kw12-3 PCB Microswitch Hot
 https://www.ebay.com/p/10pcs-Micro-Roller-Lever-Arm-Open-Close-Limit-Switch-Kw12-3-PCB-Microswitch-Hot/19008125867?iid=253466008016
 
-- spool of wire (red and black)
-7.5m of solid core 22 AWG wire (red and black)
+- spool of wire (red and black and blue)
+7.5m of solid core 22 AWG wire (red and black and blue)
 https://shop.pimoroni.com/products/wire-spool
 
 // other wire
@@ -39,3 +39,4 @@ things we may need ??
 - other used plastic contaners (free)
 - cooked bacon fat (free)
 - oven / bathtub cleaner (something with lye in it)
+- CLR
