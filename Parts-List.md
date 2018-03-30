@@ -30,6 +30,7 @@ things we have (for free)
 things we may need ??
 - regular motor
 https://www.adafruit.com/product/2307
+https://www.digikey.com/product-detail/en/sparkfun-electronics/ROB-09347/1568-1318-ND/5766905&?gclid=EAIaIQobChMI6ufWgtuS2gIVF8DICh28JQaqEAQYAyABEgJZ-vD_BwE
 
 - 5 Volt relay
 
