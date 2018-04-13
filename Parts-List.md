@@ -14,6 +14,10 @@ https://shop.pimoroni.com/products/wire-spool
 // PRODUCT ID: 288
 // https://www.adafruit.com/product/288
 
+- relay
+SMAKN® 5V Active Low 2 Channel Relay Shield Module for Arduino UNO 2560 1280 ARM PIC AVR STM32 Raspberry Pi
+https://www.amazon.com/dp/B00VH8926C/ref=asc_df_B00VH8926C5423273/?tag=hyprod-20&creative=395033&creativeASIN=B00VH8926C&linkCode=df0&hvadid=196274408286&hvpos=1o1&hvnetw=g&hvrand=2844293306323032584&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9007215&hvtargid=pla-315539484865
+
 - servo motors
 Micro servo
 PRODUCT ID: 169
