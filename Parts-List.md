@@ -23,6 +23,9 @@ Micro servo
 PRODUCT ID: 169
 https://www.adafruit.com/product/169?gclid=EAIaIQobChMI6ufWgtuS2gIVF8DICh28JQaqEAQYAiABEgJrrfD_BwE
 
+- Arduino Mega 2560
+Arduino Mega 2560 R3 ATmega16U2 Development Board + USB Cable Diy Starter Kit ATmega2560 Mega2560 Atmega 
+https://www.newegg.com/Product/Product.aspx?Item=9SIABKS4N58115&ignorebbr=1&nm_mc=KNC-GoogleMKP-PC&cm_mmc=KNC-GoogleMKP-PC-_-pla-_-Gadgets-_-9SIABKS4N58115&gclid=Cj0KCQjwh7zWBRCiARIsAId9b4pC1sXcJXLWJFBfpTxTXvApPscjtG2yAhwylV6NuCnjp5aH5MsR6tgaAk4oEALw_wcB&gclsrc=aw.ds
 
 things we have (for free)
 - solder for soldering iron
